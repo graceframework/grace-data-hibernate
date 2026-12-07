@@ -1,3 +1,25 @@
+=== 2024.2.1
+
+link:{github}/releases/tag/v2024.2.1[release notes]
+
+🛠 Improvements
+
+* Add release notes for 2024.2.1
+* Correct the project name in NOTICE.txt link:{github}/issues/240[#240]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace Data 2024.2.1 link:{github}/issues/245[#245]
+* Upgrade to Grace Gradle Plugin 2024.2.0 link:{github}/issues/243[#243]
+* Upgrade to Gradle 8.14.8 link:{github}/issues/242[#242]
+* Upgrade to JUnit Jupiter 5.14.5 link:{github}/issues/246[#246]
+* Upgrade to JUnit Platform 1.14.5 link:{github}/issues/247[#247]
+* Upgrade to Tomcat 10.1.62 link:{github}/issues/248[#248]
+
+⚙️ Tasks
+
+* Release v2024.2.1
+
 === 2024.2.0
 
 link:{github}/releases/tag/v2024.2.0[release notes]
