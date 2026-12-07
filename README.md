@@ -1,18 +1,18 @@
 [![Main branch build status](https://github.com/graceframework/grace-data-hibernate/workflows/Grace%20CI/badge.svg?style=flat)](https://github.com/graceframework/grace-data-hibernate/actions?query=workflow%3A%Grace+CI%22)
 [![Apache 2.0 license](https://img.shields.io/badge/License-APACHE%202.0-green.svg?logo=APACHE&style=flat)](https://opensource.org/licenses/Apache-2.0)
-[![Latest version on Maven Central](https://img.shields.io/maven-central/v/org.graceframework/grace-datastore-gorm-hibernate.svg?label=Maven%20Central&logo=apache-maven&style=flat)](https://search.maven.org/search?q=g:org.graceframework)
+[![Latest version on Maven Central](https://img.shields.io/maven-central/v/org.graceframework.data/grace-datastore-gorm-hibernate.svg?label=Maven%20Central&logo=apache-maven&style=flat)](https://search.maven.org/search?q=g:org.graceframework.data)
 [![Grace Document](https://img.shields.io/badge/Grace_Document-latest-blue?style=flat&logo=asciidoctor&logoColor=E40046&labelColor=ffffff&color=f49b06)](https://graceframework.org/grace-data-hibernate/latest/)
 [![Grace on X](https://img.shields.io/twitter/follow/graceframework?style=social)](https://x.com/graceframework)
 
-[![Groovy Version](https://img.shields.io/badge/Groovy-4.0.33-blue?style=flat&color=4298b8)](https://groovy-lang.org/releasenotes/groovy-4.0.html)
-[![Grace Version](https://img.shields.io/badge/Grace-2024.2.0-blue?style=flat&color=f49b06)](https://github.com/graceframework/grace-framework/releases/tag/v2024.2.0)
+[![Groovy Version](https://img.shields.io/badge/Groovy-5.0.8-blue?style=flat&color=4298b8)](https://groovy-lang.org/releasenotes/groovy-5.0.html)
+[![Grace Version](https://img.shields.io/badge/Grace-2025.0.0-blue?style=flat&color=f49b06)](https://github.com/graceframework/grace-framework/releases/tag/v2025.0.0-M3)
 
 # Grace Data for Hibernate
 
 This project implements [GORM](https://github.com/graceframework/grace-data) for the [Hibernate ORM](https://hibernate.org/orm/).
 
 > [!IMPORTANT]
-> Currently, this plugin has been migrate to Jakarta Namespace, and support [Hibernate 5.6](https://hibernate.org/orm/releases/5.6/). Grace Framework and Grace Data 2024.2 will continue to use Hibernate 5.6. 
+> Currently, this plugin has been migrate to Jakarta Namespace, and support [Hibernate 5.6](https://hibernate.org/orm/releases/5.6/). Grace Framework and Grace Data 2024.2 and 2025.0 will continue to use Hibernate 5.6. 
 
 From version 2023.0.0-M5, this plugin has been renamed from the original `hibernate5` to `hibernate`.
 
@@ -42,6 +42,7 @@ To make it easier for users to use and upgrade, Grace Data Hibernate adopts a ve
 
 | GORM Hibernate Version | Grace Version |
 |------------------------|---------------|
+| 2025.0.x               | 2025.0.x      |
 | 2024.2.x               | 2024.2.x      |
 | 2024.1.x               | 2024.1.x      |
 | 2024.0.x               | 2024.0.x      |
@@ -55,7 +56,7 @@ To make it easier for users to use and upgrade, Grace Data Hibernate adopts a ve
 
 ## Ducumentation
 
-* [2024.2.x](https://graceframework.org/grace-data-hibernate/2024.2.x/)
+* [2025.0.x](https://graceframework.org/grace-data-hibernate/2025.0.x/)
 
 ## License
 
