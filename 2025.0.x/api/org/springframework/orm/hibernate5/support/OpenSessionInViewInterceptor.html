@@ -131,7 +131,7 @@ implements <a href='../../../../../org.springframework.web.context.request.Async
  reassociation of persistent objects with a Hibernate <CODE>Session</CODE> has to
  occur at the very beginning of request processing, to avoid clashes with already
  loaded instances of the same objects.
-  <DL><DT><B>Authors:</B></DT><DD>Juergen Hoeller</DD></DL><DL><DT><B>Since:</B></DT><DD>4.2</DD></DL><DL><DT><B>See Also:</B></DT><DD><a href='../../../../../org/springframework/orm/hibernate5/support/OpenSessionInViewFilter.html' title='OpenSessionInViewFilter'>OpenSessionInViewFilter</a></DD><DD><a href='../../../../../org/springframework/orm/hibernate5/support/OpenSessionInterceptor.html' title='OpenSessionInterceptor'>OpenSessionInterceptor</a></DD><DD><a href='../../../../../org/springframework/orm/hibernate5/HibernateTransactionManager.html' title='HibernateTransactionManager'>HibernateTransactionManager</a></DD><DD><a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a></DD><DD><a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/SessionFactory.html#getCurrentSession()' title='SessionFactory.getCurrentSession'>SessionFactory.getCurrentSession</a></DD></DL></p>
+  <DL><DT><B>Authors:</B></DT><DD>Juergen Hoeller</DD></DL><DL><DT><B>Since:</B></DT><DD>4.2</DD></DL><DL><DT><B>See Also:</B></DT><DD><a href='../../../../../org/springframework/orm/hibernate5/support/OpenSessionInViewFilter.html' title='OpenSessionInViewFilter'>OpenSessionInViewFilter</a></DD><DD><a href='../../../../../org/springframework/orm/hibernate5/support/OpenSessionInterceptor.html' title='OpenSessionInterceptor'>OpenSessionInterceptor</a></DD><DD><a href='../../../../../org/springframework/orm/hibernate5/HibernateTransactionManager.html' title='HibernateTransactionManager'>HibernateTransactionManager</a></DD><DD><a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a></DD><DD><a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/SessionFactory.html#getCurrentSession()' title='SessionFactory.getCurrentSession'>SessionFactory.getCurrentSession</a></DD></DL></p>
 
           </li>
     </ul>
@@ -244,7 +244,7 @@ implements <a href='../../../../../org.springframework.web.context.request.Async
                             <td class="colFirst"><code></code></td>
                             <td class="colLast"><code>public&nbsp;void</code></td>
                             <td class="colLast"><code><strong><a href="#preHandle(org.springframework.web.context.request.WebRequest)">preHandle</a></strong>(<a href='../../../../../org.springframework.web.context.request.WebRequest.html'>WebRequest</a> request)</code><br>Open a new Hibernate <CODE>Session</CODE> according and bind it to the thread via the
- <a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a>.</td>
+ <a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a>.</td>
                         </tr>
                         
                         <tr class="rowColor">
@@ -337,7 +337,7 @@ implements <a href='../../../../../org.springframework.web.context.request.Async
                             <li class="blockList">
                                 <h4>@<a href='https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Override.html' title='Override'>Override</a><br>public&nbsp;void <strong>afterCompletion</strong>(<a href='../../../../../org.springframework.web.context.request.WebRequest.html'>WebRequest</a> request, @org.springframework.lang.Nullable<br><a href='https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Exception.html' title='Exception'>Exception</a> ex)</h4>
                                 <p> Unbind the Hibernate <CODE>Session</CODE> from the thread and close it.
-	  <DL><DT><B>See Also:</B></DT><DD><a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a></DD></DL></p>
+	  <DL><DT><B>See Also:</B></DT><DD><a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a></DD></DL></p>
                             </li>
                         </ul>
                     
@@ -394,7 +394,7 @@ implements <a href='../../../../../org.springframework.web.context.request.Async
                             <li class="blockList">
                                 <h4>@<a href='https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Override.html' title='Override'>Override</a><br>public&nbsp;void <strong>preHandle</strong>(<a href='../../../../../org.springframework.web.context.request.WebRequest.html'>WebRequest</a> request)</h4>
                                 <p> Open a new Hibernate <CODE>Session</CODE> according and bind it to the thread via the
- <a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a>.
+ <a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/transaction/support/TransactionSynchronizationManager.html' title='TransactionSynchronizationManager'>TransactionSynchronizationManager</a>.
 	 </p>
                             </li>
                         </ul>

@@ -111,7 +111,7 @@ extends <a href='https://docs.oracle.com/en/java/javase/17/docs/api/java.base/ja
 implements <a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/resource/beans/container/spi/BeanContainer.html' title='BeanContainer'>BeanContainer</a></pre>
 
     <p> Spring's implementation of Hibernate's <a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/resource/beans/container/spi/BeanContainer.html' title='BeanContainer'>BeanContainer</a> SPI,
- delegating to a Spring <a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/beans/factory/config/ConfigurableListableBeanFactory.html' title='ConfigurableListableBeanFactory'>ConfigurableListableBeanFactory</a>.
+ delegating to a Spring <a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/beans/factory/config/ConfigurableListableBeanFactory.html' title='ConfigurableListableBeanFactory'>ConfigurableListableBeanFactory</a>.
 
  <p>Auto-configured by <a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBean.html#setBeanFactory' title='LocalSessionFactoryBean.setBeanFactory'>LocalSessionFactoryBean.setBeanFactory</a>,
  programmatically supported via <a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBuilder.html#setBeanContainer' title='LocalSessionFactoryBuilder.setBeanContainer'>LocalSessionFactoryBuilder.setBeanContainer</a>,
@@ -138,11 +138,11 @@ implements <a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/re
  </pre>
 
  Please note that Spring's <a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBean.html' title='LocalSessionFactoryBean'>LocalSessionFactoryBean</a> is an immediate alternative
- to <a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/orm/jpa/LocalContainerEntityManagerFactoryBean.html' title='LocalContainerEntityManagerFactoryBean'>LocalContainerEntityManagerFactoryBean</a> for
+ to <a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/orm/jpa/LocalContainerEntityManagerFactoryBean.html' title='LocalContainerEntityManagerFactoryBean'>LocalContainerEntityManagerFactoryBean</a> for
  common JPA purposes: The Hibernate <CODE>SessionFactory</CODE> will natively expose the JPA
  <CODE>EntityManagerFactory</CODE> interface as well, and Hibernate <CODE>BeanContainer</CODE>
  integration will be registered out of the box.
-  <DL><DT><B>Authors:</B></DT><DD>Juergen Hoeller</DD></DL><DL><DT><B>Since:</B></DT><DD>5.1</DD></DL><DL><DT><B>See Also:</B></DT><DD><a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBean.html#setBeanFactory' title='LocalSessionFactoryBean.setBeanFactory'>LocalSessionFactoryBean.setBeanFactory</a></DD><DD><a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBuilder.html#setBeanContainer' title='LocalSessionFactoryBuilder.setBeanContainer'>LocalSessionFactoryBuilder.setBeanContainer</a></DD><DD><a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/orm/jpa/LocalContainerEntityManagerFactoryBean.html#setJpaPropertyMap' title='LocalContainerEntityManagerFactoryBean.setJpaPropertyMap'>LocalContainerEntityManagerFactoryBean.setJpaPropertyMap</a></DD><DD><a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/cfg/AvailableSettings.html#BEAN_CONTAINER' title='AvailableSettings.BEAN_CONTAINER'>AvailableSettings.BEAN_CONTAINER</a></DD></DL></p>
+  <DL><DT><B>Authors:</B></DT><DD>Juergen Hoeller</DD></DL><DL><DT><B>Since:</B></DT><DD>5.1</DD></DL><DL><DT><B>See Also:</B></DT><DD><a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBean.html#setBeanFactory' title='LocalSessionFactoryBean.setBeanFactory'>LocalSessionFactoryBean.setBeanFactory</a></DD><DD><a href='../../../../org/springframework/orm/hibernate5/LocalSessionFactoryBuilder.html#setBeanContainer' title='LocalSessionFactoryBuilder.setBeanContainer'>LocalSessionFactoryBuilder.setBeanContainer</a></DD><DD><a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/orm/jpa/LocalContainerEntityManagerFactoryBean.html#setJpaPropertyMap' title='LocalContainerEntityManagerFactoryBean.setJpaPropertyMap'>LocalContainerEntityManagerFactoryBean.setJpaPropertyMap</a></DD><DD><a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/cfg/AvailableSettings.html#BEAN_CONTAINER' title='AvailableSettings.BEAN_CONTAINER'>AvailableSettings.BEAN_CONTAINER</a></DD></DL></p>
 
           </li>
     </ul>
@@ -179,7 +179,7 @@ implements <a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/re
                         
                         <tr class="altColor">
                             <td class="colFirst">
-                                <code><strong><a href="#SpringBeanContainer(org.springframework.beans.factory.config.ConfigurableListableBeanFactory)">SpringBeanContainer</a></strong>(<a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/beans/factory/config/ConfigurableListableBeanFactory.html' title='ConfigurableListableBeanFactory'>ConfigurableListableBeanFactory</a> beanFactory)</code><br>Instantiate a new SpringBeanContainer for the given bean factory.</td>
+                                <code><strong><a href="#SpringBeanContainer(org.springframework.beans.factory.config.ConfigurableListableBeanFactory)">SpringBeanContainer</a></strong>(<a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/beans/factory/config/ConfigurableListableBeanFactory.html' title='ConfigurableListableBeanFactory'>ConfigurableListableBeanFactory</a> beanFactory)</code><br>Instantiate a new SpringBeanContainer for the given bean factory.</td>
                         </tr>
                         
                     </table>
@@ -271,7 +271,7 @@ implements <a href='https://docs.hibernate.org/orm/5.6/javadocs/org/hibernate/re
                         <a name="SpringBeanContainer(org.springframework.beans.factory.config.ConfigurableListableBeanFactory)"><!-- --></a>
                         <ul class="blockListLast">
                             <li class="blockList">
-                                <h4>public&nbsp;<strong>SpringBeanContainer</strong>(<a href='https://docs.spring.io/spring-framework/docs/7.0.10/javadoc-api/org/springframework/beans/factory/config/ConfigurableListableBeanFactory.html' title='ConfigurableListableBeanFactory'>ConfigurableListableBeanFactory</a> beanFactory)</h4>
+                                <h4>public&nbsp;<strong>SpringBeanContainer</strong>(<a href='https://docs.spring.io/spring-framework/docs/7.0.12/javadoc-api/org/springframework/beans/factory/config/ConfigurableListableBeanFactory.html' title='ConfigurableListableBeanFactory'>ConfigurableListableBeanFactory</a> beanFactory)</h4>
                                 <p> Instantiate a new SpringBeanContainer for the given bean factory.
 	  <DL><DT><B>Parameters:</B></DT><DD><code>beanFactory</code> -  the Spring bean factory to delegate to</DD></DL></p>
                             </li>
